@@ -1,0 +1,80 @@
+:root{
+  --bg:#071022; --card:#0b1220; --muted:#98a0b3; --accent:#5eead4; --glass: rgba(255,255,255,0.03);
+  --radius:12px; --maxw:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; font-family:Inter,system-ui,Roboto,Arial; background:var(--bg); color:#e6eef8; -webkit-font-smoothing:antialiased;}
+a{color:inherit; text-decoration:none}
+.container{max-width:var(--maxw); margin:0 auto; padding:28px}
+
+/* Header */
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);position:sticky;top:0;z-index:40}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#0369a1,#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
+.brand-text small, .brand-text span{display:block;font-size:12px;color:var(--muted)}
+.nav{display:flex;align-items:center;gap:10px}
+.nav a{padding:8px 10px;border-radius:8px}
+.nav .cta{background:linear-gradient(90deg,#06b6d4,#7c3aed);color:#021025;font-weight:700}
+
+/* Responsive nav toggle */
+.nav-toggle{display:none;border:0;background:transparent;color:inherit;font-size:18px}
+@media (max-width:920px){ .nav a:not(.cta){display:none} .nav-toggle{display:inline-block} }
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start;padding:48px 28px}
+@media (max-width:920px){ .hero{grid-template-columns:1fr; } }
+.hero-left h1{font-size:28px;margin:0 0 12px}
+.muted{color:var(--muted)}
+.actions{display:flex;gap:12px;margin-top:14px}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+.primary{background:linear-gradient(90deg,#06b6d4,#7c3aed);color:#021025}
+.ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--accent)}
+
+/* Right card */
+.card{background:linear-gradient(180deg,var(--card),rgba(10,16,28,0.6));padding:18px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+.card input{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+
+/* Steps */
+.how{padding:18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:var(--glass);padding:14px;border-radius:10px}
+@media (max-width:920px){ .steps{grid-template-columns:1fr} }
+
+/* Small features */
+.small-features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.feature{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:10px}
+@media (max-width:920px){ .small-features{grid-template-columns:1fr} }
+
+/* Form */
+.form-card{padding:22px}
+.case-form label{display:block;margin-bottom:12px;font-weight:600}
+.case-form input, .case-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.form-row{display:flex;gap:12px}
+.form-row label{flex:1}
+.consent{display:flex;align-items:center;gap:8px}
+
+/* Status list */
+.status-box{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;margin-top:12px}
+.status-list{list-style:none;padding:0;margin:10px 0}
+
+/* Footer */
+.site-footer{margin-top:28px;padding:18px 28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+.foot-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:center}
+@media (max-width:720px){ .foot-grid{grid-template-columns:1fr; text-align:center} }
+
+/* Small UI */
+.muted.small{font-size:13px;color:var(--muted)}
+
+/* Animations & responsive touches */
+@media (prefers-reduced-motion: no-preference){
+  body{animation:fadeIn 0.9s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .step{transition:transform .26s ease, box-shadow .26s ease}
+  .step:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(0,0,0,0.45)}
+}
+
+/* Light theme override */
+.light-theme{
+  --bg:#f7f9fb; --card:#ffffff; --muted:#52606d; --accent:#006b9a; color:#071022;
+}
+.light-theme body{background:var(--bg); color:var(--text)}

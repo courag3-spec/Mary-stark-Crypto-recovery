@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mary-Stark — Crypto Recovery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><div class="logo">MS</div><div class="brand-text"><strong>Mary-Stark</strong><span>Crypto Recovery</span></div></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="submit.html" class="cta">Submit Case</a>
+      <a href="track.html">Track</a>
+      <a href="about.html">About</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Recover lost or stolen crypto — realistic, fast, transparent</h1>
+        <p class="muted">We trace on-chain flows, notify exchanges, and work with authorities when needed. This is a secure demo — connect a backend to go live.</p>
+        <div class="actions">
+          <a class="btn primary" href="submit.html">Start Recovery Case</a>
+          <a class="btn ghost" href="track.html">Track a Case</a>
+        </div>
+        <ul class="trust">
+          <li>✅ Clear process</li>
+          <li>✅ No upfront false promises</li>
+          <li>✅ Forensics-driven</li>
+        </ul>
+      </div>
+      <aside class="hero-right">
+        <div class="card">
+          <h3>Quick tracker</h3>
+          <input id="homeTrackInput" placeholder="Enter Case ID (e.g. CASE-ABC123)" />
+          <div class="row">
+            <button class="btn primary" id="homeTrackBtn">Check</button>
+            <a class="btn ghost" href="submit.html">Open Case</a>
+          </div>
+          <p id="homeTrackResult" class="muted small" style="margin-top:8px"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="how container">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><strong>1. Submit</strong><p class="muted">TXID, wallet, evidence — start a case.</p></div>
+        <div class="step"><strong>2. Investigate</strong><p class="muted">Automated triage + analyst review.</p></div>
+        <div class="step"><strong>3. Escalate</strong><p class="muted">Contact exchanges; involve authorities when needed.</p></div>
+      </div>
+    </section>
+
+    <section class="container small-features">
+      <div class="feature"><strong>Partnership-ready</strong><p class="muted">Designed to integrate analytics & exchange contacts.</p></div>
+      <div class="feature"><strong>Transparent</strong><p class="muted">Clear terms & no secret fees in this platform.</p></div>
+      <div class="feature"><strong>Privacy-first</strong><p class="muted">Files stored locally in mode; backend required for production.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div>© <span id="year"></span> Mary-Stark</div>
+      <div class="muted small">This demo is not legal advice. Real recovery requires cooperation with exchanges & law enforcement.</div>
+      <div><a href="about.html">Contact</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

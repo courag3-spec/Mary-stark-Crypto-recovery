@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Track Case — Mary-Stark</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><div class="logo">MS</div><div class="brand-text"><strong>Mary-Stark</strong></div></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="submit.html">Submit Case</a>
+      <a href="track.html" class="cta">Track</a>
+      <a href="about.html">About</a>
+      <button id="theme-toggle-3" class="theme-toggle">🌙</button>
+      <button id="nav-toggle-3" class="nav-toggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Track your case</h2>
+      <p class="muted">Enter the Case ID you received after submitting.</p>
+
+      <div class="row" style="gap:12px">
+        <input id="caseIdInput" placeholder="CASE-..." style="flex:1">
+        <button id="trackBtn" class="btn primary">Check</button>
+      </div>
+
+      <div id="trackResult" class="status-box" style="margin-top:14px;display:none">
+        <div><strong>Case:</strong> <span id="trackCaseId"></span></div>
+        <ul id="statusList" class="status-list"></ul>
+      </div>
+
+      <p id="notFound" class="muted" style="margin-top:12px;display:none">Case not found in this demo. (Demo stores cases in your browser localStorage.)</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

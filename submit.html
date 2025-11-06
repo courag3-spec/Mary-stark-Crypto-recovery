@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Submit Case — Mary-Stark</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><div class="logo">MS</div><div class="brand-text"><strong>Mary-Stark</strong></div></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="submit.html" class="cta">Submit Case</a>
+      <a href="track.html">Track</a>
+      <a href="about.html">About</a>
+      <button id="theme-toggle-2" class="theme-toggle">🌙</button>
+      <button id="nav-toggle-2" class="nav-toggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <h2>Start a Recovery Case</h2>
+      <p class="muted">Provide accurate details. After submission you'll get a Case ID to track progress.</p>
+
+      <form id="caseForm" class="case-form">
+        <div class="form-row">
+          <label>Full name<input id="name" name="name" type="text" required></label>
+          <label>Email<input id="email" name="email" type="email" required></label>
+        </div>
+
+        <label>Wallet address involved<input id="wallet" name="wallet" type="text" required></label>
+        <label>Transaction hash (TXID)<input id="txid" name="txid" type="text" placeholder="Optional"></label>
+        <label>Amount (optional)<input id="amount" name="amount" type="number" step="any"></label>
+        <label>What happened?<textarea id="story" name="story" rows="5"></textarea></label>
+
+        <label>Attach evidence (image/pdf)<input id="evidence" name="evidence" type="file" accept="image/*,application/pdf"></label>
+
+        <div class="row">
+          <button type="submit" class="btn primary">Submit Case</button>
+          <a class="btn ghost" href="track.html">Track Case</a>
+        </div>
+      </form>
+
+      <div id="submitted" class="status-box" style="display:none">
+        <p>Thanks — your Case ID is <strong id="newCaseId"></strong></p>
+        <div class="row">
+          <button id="copyCaseBtn" class="btn ghost">Copy ID</button>
+          <a id="gotoTrack" class="btn primary" href="#">Open Tracker</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
